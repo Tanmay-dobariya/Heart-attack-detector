@@ -1,0 +1,19 @@
+[project]
+name = "heart-attack-detector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+heart-attack-detector = "heart_attack_detector:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
